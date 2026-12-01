@@ -1,0 +1,1759 @@
+{
+ "meta": {
+  "title": "Kyoto in the Last Days of the Samurai",
+  "range": [
+   1853,
+   1868
+  ],
+  "note": "Years that are unknown or disputed are treated as approximate (c.) and kept in year_conf"
+ },
+ "events": [
+  {
+   "id": "ev_ansei",
+   "title": "Ansei Purge",
+   "place": "Kyoto and elsewhere",
+   "t": 1858.667,
+   "label": "1858–59",
+   "conf": "Established",
+   "point": "Ii Naosuke cracked down on his opponents. In Kyoto, Umeda Unpin was the first to be arrested",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 安政の大獄(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%94%BF%E3%81%AE%E5%A4%A7%E7%8D%84"
+    },
+    {
+     "label": "Japanese Wikipedia: 梅田雲浜(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%94%B0%E9%9B%B2%E6%B5%9C"
+    }
+   ]
+  },
+  {
+   "id": "ev_tenchu",
+   "title": "Wave of political killings",
+   "place": "Kyoto, Shijo riverbank and elsewhere",
+   "t": 1862.783,
+   "label": "Oct 1862",
+   "conf": "Established",
+   "point": "Pro-emperor radicals killed one official after another. Honma Seiichiro was cut down and his head displayed on the Shijo riverbank",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 本間精一郎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E9%96%93%E7%B2%BE%E4%B8%80%E9%83%8E"
+    },
+    {
+     "label": "Japanese Wikipedia: 京都守護職(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%AE%88%E8%AD%B7%E8%81%B7"
+    }
+   ]
+  },
+  {
+   "id": "ev_mibu",
+   "title": "Founding of the Mibu Roshigumi",
+   "place": "Mibu",
+   "t": 1863.167,
+   "label": "Mar 1863",
+   "conf": "Established",
+   "point": "Kondo Isami, Serizawa Kamo and others stayed in Kyoto and formed the Mibu Roshigumi (later the Shinsengumi) based in Mibu",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 壬生浪士組(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A3%AC%E7%94%9F%E6%B5%AA%E5%A3%AB%E7%B5%84"
+    },
+    {
+     "label": "Japanese Wikipedia: 新選組(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%81%B8%E7%B5%84"
+    }
+   ]
+  },
+  {
+   "id": "ev_0818",
+   "title": "Coup of 18 August",
+   "place": "Sakaimachi Gate and elsewhere",
+   "t": 1863.746,
+   "label": "Sep 1863",
+   "conf": "Established",
+   "point": "Aizu and Satsuma drove the Choshu domain and radical court nobles out of Kyoto. Seven nobles gathered at Myoho-in and fled west",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 八月十八日の政変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%88%E5%8D%81%E5%85%AB%E6%97%A5%E3%81%AE%E6%94%BF%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 七卿落ち(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%8D%BF%E8%90%BD%E3%81%A1"
+    }
+   ]
+  },
+  {
+   "id": "ev_ikedaya",
+   "title": "Ikedaya Incident",
+   "place": "Sanjo Kobashi, Ikedaya inn",
+   "t": 1864.519,
+   "label": "Jul 1864",
+   "conf": "Established",
+   "point": "The Shinsengumi raided pro-emperor activists meeting at the Ikedaya inn. Many Choshu and Tosa men were killed or wounded",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 池田屋事件(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E5%B1%8B%E4%BA%8B%E4%BB%B6"
+    }
+   ]
+  },
+  {
+   "id": "ev_kinmon",
+   "title": "Kinmon Incident (Hamaguri Gate Rebellion)",
+   "place": "Around the Kyoto Imperial Palace",
+   "t": 1864.635,
+   "label": "Aug 1864",
+   "conf": "Established",
+   "point": "Choshu troops fought Aizu, Satsuma and others around the palace and were routed. About 30,000 homes in the city burned",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 禁門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A6%81%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 蛤御門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9B%A4%E5%BE%A1%E9%96%80%E3%81%AE%E5%A4%89"
+    }
+   ]
+  },
+  {
+   "id": "ev_satcho",
+   "title": "Satsuma-Choshu Alliance",
+   "place": "Satsuma residence, Konoe family villa",
+   "t": 1866.183,
+   "label": "Mar 1866",
+   "conf": "Established",
+   "point": "With Sakamoto Ryoma as go-between, Satsuma and Choshu formed an alliance in Kyoto",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 薩長同盟(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E9%95%B7%E5%90%8C%E7%9B%9F"
+    }
+   ]
+  },
+  {
+   "id": "ev_taisei",
+   "title": "Return of power to the emperor",
+   "place": "Nijo Castle",
+   "t": 1867.855,
+   "label": "Nov 1867",
+   "conf": "Established",
+   "point": "At Nijo Castle, Tokugawa Yoshinobu formally offered to hand power back. The court accepted the next day",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 大政奉還(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%94%BF%E5%A5%89%E9%82%84"
+    }
+   ]
+  },
+  {
+   "id": "ev_omiya",
+   "title": "Omiya Incident",
+   "place": "Kawaramachi-dori, south of Takoyakushi",
+   "t": 1867.941,
+   "label": "Dec 1867",
+   "conf": "Established",
+   "point": "Sakamoto Ryoma and Nakaoka Shintaro were attacked at the Omiya. The Mimawarigumi is the leading suspect",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 近江屋事件(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%B1%8B%E4%BA%8B%E4%BB%B6"
+    }
+   ]
+  },
+  {
+   "id": "ev_abura",
+   "title": "Aburanokoji Incident",
+   "place": "Aburanokoji-Shichijo",
+   "t": 1867.95,
+   "label": "Dec 1867",
+   "conf": "Established",
+   "point": "The Shinsengumi killed Ito Kashitaro and others, wiping out the Goryo Eji",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 油小路事件(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B9%E5%B0%8F%E8%B7%AF%E4%BA%8B%E4%BB%B6"
+    },
+    {
+     "label": "Japanese Wikipedia: 御陵衛士(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E9%99%B5%E8%A1%9B%E5%A3%AB"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": "n_perry",
+   "short": "The Black Ships came far from Kyoto. Kyoto suffered disaster after disaster, and the era name changed in 1855",
+   "title": "Kyoto after the Black Ships",
+   "t0": 1853.0,
+   "t1": 1858.583,
+   "label": "1853–58",
+   "text": "Perry’s arrival in 1853 happened off Uraga, far from Kyoto. Still, Kyoto saw the Black Ships news, a major earthquake and a fire at the palace one after another, and in 1855 the era was renamed Ansei. Over the trade treaties, senior councillor Hotta Masayoshi came to Kyoto in 1858 to seek imperial approval.",
+   "outside": "Outside Kyoto",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: ペリー来航(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%AA%E3%83%BC%E6%9D%A5%E8%88%AA"
+    },
+    {
+     "label": "Japanese Wikipedia: 孝明天皇(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AD%9D%E6%98%8E%E5%A4%A9%E7%9A%87"
+    },
+    {
+     "label": "Japanese Wikipedia: 日米修好通商条約(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%B1%B3%E4%BF%AE%E5%A5%BD%E9%80%9A%E5%95%86%E6%9D%A1%E7%B4%84"
+    }
+   ]
+  },
+  {
+   "id": "n_sakurada",
+   "short": "The Sakuradamon Incident happened outside Kyoto. Court and shogunate drew closer through Princess Kazu’s marriage",
+   "title": "Uniting court and shogunate after Sakuradamon",
+   "t0": 1860.167,
+   "t1": 1862.667,
+   "label": "1860–62",
+   "text": "In March 1860, Ii Naosuke was attacked outside the Sakurada Gate of Edo Castle (outside Kyoto). In June that year, the Kyoto deputy asked the court for Princess Kazu’s hand for the shogun, and in February 1862 she married Shogun Iemochi. The push to bring court and shogunate together came from Kyoto.",
+   "outside": "Outside Kyoto",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 桜田門外の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E7%94%B0%E9%96%80%E5%A4%96%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 孝明天皇(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AD%9D%E6%98%8E%E5%A4%A9%E7%9A%87"
+    },
+    {
+     "label": "Japanese Wikipedia: 和宮親子内親王(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E5%AE%AE%E8%A6%AA%E5%AD%90%E5%86%85%E8%A6%AA%E7%8E%8B"
+    }
+   ]
+  },
+  {
+   "id": "n_shugo",
+   "short": "Killings continued, and Aizu lord Matsudaira Katamori became Protector of Kyoto",
+   "title": "Creation of the Protector of Kyoto",
+   "t0": 1862.73,
+   "t1": 1862.78,
+   "label": "Sep 1862",
+   "text": "With killings of officials and raids on merchants continuing, the shogunate decided the deputy and magistrates could not keep order alone. On 24 September 1862, Aizu lord Matsudaira Katamori became Protector of Kyoto, with Konkai Komyoji as his headquarters.",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 京都守護職(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%AE%88%E8%AD%B7%E8%81%B7"
+    },
+    {
+     "label": "Japanese Wikipedia: 金戒光明寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%88%92%E5%85%89%E6%98%8E%E5%AF%BA"
+    }
+   ]
+  },
+  {
+   "id": "n_choshu1",
+   "short": "Blaming Choshu for the Kinmon Incident, the shogunate launched a punitive campaign",
+   "title": "After the Kinmon Incident",
+   "t0": 1864.638,
+   "t1": 1866.18,
+   "label": "1864–66",
+   "text": "Holding Choshu responsible for the Kinmon Incident, the shogunate assembled an army against it. Choshu was given surrender terms, including the ritual suicide of its senior retainers. In Kyoto, Hitotsubashi Yoshinobu with Aizu and Kuwana came to lead political affairs.",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 第一次長州征討(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%95%B7%E5%B7%9E%E5%BE%81%E8%A8%8E"
+    },
+    {
+     "label": "Japanese Wikipedia: 禁門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A6%81%E9%96%80%E3%81%AE%E5%A4%89"
+    }
+   ]
+  },
+  {
+   "id": "n_komei",
+   "short": "The shogunate struggled against Choshu. Emperor Komei died",
+   "title": "Second Choshu campaign and Emperor Komei’s death",
+   "t0": 1866.186,
+   "t1": 1867.853,
+   "label": "1866–67",
+   "text": "The year after the alliance, the shogunate attacked Choshu again but struggled, and with Shogun Iemochi’s death a ceasefire followed. The limits of shogunate power became plain. On 30 January 1867 Emperor Komei died, and his tomb was built within Sennyuji.",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 第二次長州征討(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%95%B7%E5%B7%9E%E5%BE%81%E8%A8%8E"
+    },
+    {
+     "label": "Japanese Wikipedia: 孝明天皇(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AD%9D%E6%98%8E%E5%A4%A9%E7%9A%87"
+    }
+   ]
+  },
+  {
+   "id": "n_osei",
+   "short": "Restoration of imperial rule declared at the palace. The shogunate was abolished",
+   "title": "Restoration of Imperial Rule",
+   "t0": 1867.952,
+   "t1": 1868.068,
+   "label": "Jan 1868",
+   "text": "On 3 January 1868, the restoration of imperial rule was proclaimed at the Kyoto Imperial Palace, abolishing the shogunate and creating a new government. That evening’s Kogosho Conference decided Tokugawa Yoshinobu should give up his rank and lands.",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 王政復古の大号令(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8E%8B%E6%94%BF%E5%BE%A9%E5%8F%A4%E3%81%AE%E5%A4%A7%E5%8F%B7%E4%BB%A4"
+    },
+    {
+     "label": "Japanese Wikipedia: 小御所会議(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%BE%A1%E6%89%80%E4%BC%9A%E8%AD%B0"
+    }
+   ]
+  },
+  {
+   "id": "n_toba",
+   "short": "The fighting was south of Kyoto. Power passed to the new government",
+   "title": "Battle of Toba-Fushimi",
+   "t0": 1868.071,
+   "t1": 1868.167,
+   "label": "Jan 1868",
+   "text": "The battlefields were Kamitoba, Shimotoba, Fushimi and other areas south of Kyoto, not the city centre. Yoshinobu had already moved to Osaka Castle, along with Aizu and Kuwana troops. Power in Kyoto passed to the new government, and the Boshin War began.",
+   "outside": "Outside Kyoto",
+   "src": [
+    {
+     "label": "Japanese Wikipedia: 鳥羽・伏見の戦い(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E3%83%BB%E4%BC%8F%E8%A6%8B%E3%81%AE%E6%88%A6%E3%81%84"
+    },
+    {
+     "label": "Japanese Wikipedia: 戊辰戦争(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%88%8A%E8%BE%B0%E6%88%A6%E4%BA%89"
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "id": "k001",
+   "name": "Kiyomizu-dera (Gessho of Jojuin)",
+   "kind": "R",
+   "lat": 34.99442,
+   "lon": 135.78448,
+   "event_id": "ev_ansei",
+   "year": 1858.583,
+   "year_label": "1858",
+   "year_conf": "定説",
+   "groups": [
+    "Activists (other)"
+   ],
+   "why": "Gessho, head priest of Jojuin, a sub-temple of Kiyomizu-dera, was a known pro-emperor monk and close to Saigo Takamori.",
+   "check": "Hunted during the Ansei Purge, Gessho left Kyoto with Saigo in 1858 and later drowned himself in Kinko Bay, Kagoshima (Wikipedia: Gessho). His grave is at Kiyomizu-dera, where a memorial service is held on the anniversary of his death.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 月照(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E7%85%A7"
+    },
+    {
+     "label": "Japanese Wikipedia: 清水寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%AF%BA"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/336641107"
+    }
+   ],
+   "pos_source": "osm:way/336641107"
+  },
+  {
+   "id": "k002",
+   "name": "Monument to Umeda Unpin",
+   "kind": "O",
+   "lat": 34.99968,
+   "lon": 135.78343,
+   "event_id": "ev_ansei",
+   "year": 1858.667,
+   "year_label": "c. 1858",
+   "year_conf": "頃",
+   "groups": [
+    "Activists (other)"
+   ],
+   "why": "A monument to Umeda Unpin, a Confucian scholar from the Obama domain. He is said to be the first person arrested in the Ansei Purge; he was sent to Edo and died in October 1859.",
+   "check": "The monument stands in the Ryozen cemetery area (OSM). That he was the first arrested and the year he died come from Wikipedia (Umeda Unpin). The exact date could not be confirmed in sources, so the year is marked c.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 梅田雲浜(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%94%B0%E9%9B%B2%E6%B5%9C"
+    },
+    {
+     "label": "Japanese Wikipedia: 京都霊山護國神社(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E9%9C%8A%E5%B1%B1%E8%AD%B7%E5%9C%8B%E7%A5%9E%E7%A4%BE"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5273114470"
+    }
+   ],
+   "pos_source": "osm:node/5273114470"
+  },
+  {
+   "id": "k003",
+   "name": "Site of Yanagawa Seigan and Koran’s home",
+   "kind": "O",
+   "lat": 35.01775,
+   "lon": 135.77206,
+   "event_id": "ev_ansei",
+   "year": 1858.75,
+   "year_label": "1858",
+   "year_conf": "定説",
+   "groups": [
+    "Activists (other)"
+   ],
+   "why": "A monument marking where the poet Yanagawa Seigan and his wife Koran lived. Seigan was a target of the Ansei Purge, but died suddenly of cholera in 1858 just before the mass arrests began.",
+   "check": "Monument name and position come from OSM. Wikipedia does not confirm where in Kyoto they lived, so treat the exact site as a rough guide.",
+   "rumor": "He is “said to” have died three days before the arrests began, but the source itself reports this as hearsay.",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 梁川星巌(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A2%81%E5%B7%9D%E6%98%9F%E5%B7%8C"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/10608015328"
+    }
+   ],
+   "pos_source": "osm:node/10608015328"
+  },
+  {
+   "id": "k004",
+   "name": "Site of the Hikone domain residence",
+   "kind": "O",
+   "lat": 35.00754,
+   "lon": 135.77036,
+   "event_id": "ev_ansei",
+   "year": 1858.417,
+   "year_label": "c. 1858",
+   "year_conf": "頃",
+   "groups": [
+    "Shogunate / Hikone"
+   ],
+   "why": "In the late Edo period, the Hikone domain kept its Kyoto residence south of Kawaramachi-Sanjo. Its lord, Ii Naosuke, led the Ansei Purge as chief minister.",
+   "check": "The “south of Sanjo” location matches Wikipedia (Hikone Domain) and the monument position (OSM). How long the residence stood and its grounds could not be confirmed, so the year is marked c.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 彦根藩(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E8%97%A9"
+    },
+    {
+     "label": "Japanese Wikipedia: 安政の大獄(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%94%BF%E3%81%AE%E5%A4%A7%E7%8D%84"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4641457112"
+    }
+   ],
+   "pos_source": "osm:node/4641457112"
+  },
+  {
+   "id": "k005",
+   "name": "Konkai Komyoji (Aizu headquarters)",
+   "kind": "R",
+   "lat": 35.01947,
+   "lon": 135.78842,
+   "event_id": "ev_tenchu",
+   "year": 1862.73,
+   "year_label": "Sep 1862",
+   "year_conf": "定説",
+   "groups": [
+    "Aizu"
+   ],
+   "why": "When Matsudaira Katamori became Protector of Kyoto in September 1862, this became his headquarters. About a thousand Aizu soldiers were stationed here, rotating every other year.",
+   "check": "Details such as the layout of the headquarters could not be confirmed in sources. The temple’s hilltop cemetery holds graves of Aizu men who died in service (separate pin).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 金戒光明寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%88%92%E5%85%89%E6%98%8E%E5%AF%BA"
+    },
+    {
+     "label": "Japanese Wikipedia: 京都守護職(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%AE%88%E8%AD%B7%E8%81%B7"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/317681824"
+    }
+   ],
+   "pos_source": "osm:way/317681824"
+  },
+  {
+   "id": "k006",
+   "name": "Aizu war dead cemetery (Konkai Komyoji)",
+   "kind": "O",
+   "lat": 35.01824,
+   "lon": 135.78592,
+   "event_id": "ev_tenchu",
+   "year": 1862.75,
+   "year_label": "1862–",
+   "year_conf": "定説",
+   "groups": [
+    "Aizu"
+   ],
+   "why": "A memorial cemetery in the hilltop graveyard of Konkai Komyoji for Aizu samurai who died while protecting Kyoto and at Toba-Fushimi.",
+   "check": "The memorial was built in 1907, not at the time (Wikipedia: Konkai Komyoji).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 金戒光明寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%88%92%E5%85%89%E6%98%8E%E5%AF%BA"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/3256771265"
+    }
+   ],
+   "pos_source": "osm:node/3256771265"
+  },
+  {
+   "id": "k007",
+   "name": "Grave of Aizu no Kotetsu",
+   "kind": "O",
+   "lat": 35.01981,
+   "lon": 135.78929,
+   "event_id": "ev_tenchu",
+   "year": 1863.0,
+   "year_label": "c. late Edo",
+   "year_conf": "頃",
+   "groups": [
+    "Aizu"
+   ],
+   "why": "The grave of Aizu no Kotetsu (Uesaka Senkichi), a chivalrous gangster who frequented the Aizu servants’ quarters. It stands in front of the priests’ quarters of Saiun-in at Konkai Komyoji.",
+   "check": "The grave’s location is confirmed by Wikipedia (Konkai Komyoji). Sources give no dates for Kotetsu beyond his link to the Aizu quarters, so the year is marked c.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 金戒光明寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%88%92%E5%85%89%E6%98%8E%E5%AF%BA"
+    },
+    {
+     "label": "Japanese Wikipedia: 会津小鉄(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E5%B0%8F%E9%89%84"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/11038452507"
+    }
+   ],
+   "pos_source": "osm:node/11038452507"
+  },
+  {
+   "id": "k008",
+   "name": "Site of the Kyoto Deputy’s office",
+   "kind": "O",
+   "lat": 35.01708,
+   "lon": 135.75045,
+   "event_id": "ev_tenchu",
+   "year": 1862.417,
+   "year_label": "Late Edo",
+   "year_conf": "頃",
+   "groups": [
+    "Shogunate / Hikone"
+   ],
+   "why": "Site of the office and residence of the Kyoto deputy, a shogunate post. It stood next to Nijo Castle on the north side; the castle itself was not used.",
+   "check": "The monument reads “Site of the Upper Residence” (OSM). The extent of the grounds is not confirmed. The Protector post was created late in the period because the deputy and magistrates could not keep order alone (Wikipedia: Protector of Kyoto).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 京都所司代(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E6%89%80%E5%8F%B8%E4%BB%A3"
+    },
+    {
+     "label": "Japanese Wikipedia: 京都守護職(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%AE%88%E8%AD%B7%E8%81%B7"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/10698177132"
+    }
+   ],
+   "pos_source": "osm:node/10698177132"
+  },
+  {
+   "id": "k009",
+   "name": "Where Honma Seiichiro was killed",
+   "kind": "O",
+   "lat": 35.00537,
+   "lon": 135.77061,
+   "event_id": "ev_tenchu",
+   "year": 1862.783,
+   "year_label": "Oct 1862",
+   "year_conf": "定説",
+   "groups": [
+    "Activists (other)"
+   ],
+   "why": "Honma Seiichiro, an activist from Echigo, was cut down on 13 October 1862, and his head was displayed on the Shijo riverbank.",
+   "check": "The killers are only “said to” be Tanaka Shinbei and Okada Izo; it has never been settled. His fiery words and actions are thought to have angered and alienated fellow activists (Wikipedia: Honma Seiichiro). The monument is on Kiyamachi-dori (OSM).",
+   "rumor": "The story that Tanaka Shinbei and Okada Izo did it is reported as hearsay even in the sources.",
+   "conf": "Disputed",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 本間精一郎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E9%96%93%E7%B2%BE%E4%B8%80%E9%83%8E"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2548425949"
+    }
+   ],
+   "pos_source": "osm:node/2548425949"
+  },
+  {
+   "id": "k010",
+   "name": "Site of Takechi Zuizan’s lodging",
+   "kind": "O",
+   "lat": 35.00957,
+   "lon": 135.77063,
+   "event_id": "ev_tenchu",
+   "year": 1863.0,
+   "year_label": "c. 1862–63",
+   "year_conf": "頃",
+   "groups": [
+    "Tosa"
+   ],
+   "why": "Takechi Zuizan (Hanpeita), leader of the Tosa Loyalist Party, moved out of the domain residence to lodgings at Sanjo-Kiyamachi, where he drafted petitions to the court.",
+   "check": "From the order of the source text, the lodging dates to around 1862–63, but the exact year is unconfirmed. Monument position from OSM.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 武市瑞山(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E5%B8%82%E7%91%9E%E5%B1%B1"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7150889590"
+    }
+   ],
+   "pos_source": "osm:node/7150889590"
+  },
+  {
+   "id": "k011",
+   "name": "Site of Mori Kansai’s house",
+   "kind": "O",
+   "lat": 35.01296,
+   "lon": 135.75813,
+   "event_id": "ev_tenchu",
+   "year": 1863.0,
+   "year_label": "c. late Edo",
+   "year_conf": "頃",
+   "groups": [
+    "Activists (other)"
+   ],
+   "why": "The painter Mori Kansai, active mainly in Kyoto, is said to have let pro-emperor activists meet in secret at his home.",
+   "check": "This is written as hearsay (“it is said”), and the year is unknown. Monument name and position from OSM.",
+   "rumor": "",
+   "conf": "Legend",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 森寛斎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E5%AF%9B%E6%96%8E"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/12142208923"
+    }
+   ],
+   "pos_source": "osm:node/12142208923"
+  },
+  {
+   "id": "k012",
+   "name": "Mibu-dera",
+   "kind": "R",
+   "lat": 35.00184,
+   "lon": 135.74355,
+   "event_id": "ev_mibu",
+   "year": 1863.167,
+   "year_label": "1863",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "A temple known for its Mibu Kyogen plays. The quarters of the Mibu Roshigumi, forerunner of the Shinsengumi, were at the Yagi residence north of the temple. The grounds hold statues of Kondo Isami and Hijikata Toshizo and the Mibuzuka graves of the corps members.",
+   "check": "Graves said to be Kondo Isami’s exist elsewhere too, including Aizuwakamatsu and Mitaka, so the Mibuzuka grave cannot be confirmed as his (Wikipedia: Mibu-dera).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 壬生寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A3%AC%E7%94%9F%E5%AF%BA"
+    },
+    {
+     "label": "Japanese Wikipedia: 新選組(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%81%B8%E7%B5%84"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/261806884"
+    }
+   ],
+   "pos_source": "osm:way/261806884"
+  },
+  {
+   "id": "k013",
+   "name": "Former Yagi residence",
+   "kind": "R",
+   "lat": 35.00227,
+   "lon": 135.74413,
+   "event_id": "ev_mibu",
+   "year": 1863.167,
+   "year_label": "1863",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "The house the Mibu Roshigumi first used as quarters. In September 1863, Kondo Isami, Hijikata Toshizo and others are said to have murdered Serizawa Kamo and Hirayama Goro here.",
+   "check": "That it survives as a Kyoto City designated cultural property is confirmed on the Wikipedia disambiguation page for Yagi House. The account of Serizawa’s murder comes from the Shinsengumi article. Opening hours and other visitor details are unconfirmed, so check before you go.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 八木家住宅(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E5%AE%B6%E4%BD%8F%E5%AE%85"
+    },
+    {
+     "label": "Japanese Wikipedia: 新選組(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%81%B8%E7%B5%84"
+    },
+    {
+     "label": "Japanese Wikipedia: 芹沢鴨(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8A%B9%E6%B2%A2%E9%B4%A8"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/627332770"
+    }
+   ],
+   "pos_source": "osm:way/627332770"
+  },
+  {
+   "id": "k014",
+   "name": "Mibuzuka (Shinsengumi memorial and bust of Kondo Isami)",
+   "kind": "O",
+   "lat": 35.00174,
+   "lon": 135.744,
+   "event_id": "ev_mibu",
+   "year": 1863.417,
+   "year_label": "c. late Edo",
+   "year_conf": "頃",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "The Mibuzuka in the grounds of Mibu-dera, honouring Shinsengumi members. Statues of Kondo Isami and Hijikata Toshizo stand here too.",
+   "check": "The bust and memorial are later additions. Whether this is Kondo Isami’s grave is another matter (see the Mibu-dera pin).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 壬生寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A3%AC%E7%94%9F%E5%AF%BA"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5922030850"
+    }
+   ],
+   "pos_source": "osm:node/5922030850"
+  },
+  {
+   "id": "k015",
+   "name": "Sumiya (Shimabara)",
+   "kind": "R",
+   "lat": 34.99233,
+   "lon": 135.74316,
+   "event_id": "ev_mibu",
+   "year": 1863.417,
+   "year_label": "c. late Edo",
+   "year_conf": "頃",
+   "groups": [
+    "Shinsengumi",
+    "Choshu"
+   ],
+   "why": "The only surviving ageya banquet house in Shimabara, a national Important Cultural Property. Pro-emperor activists such as Kusaka Genzui and Saigo Takamori met here in secret and entertained to raise funds. The Shinsengumi came here to party as well.",
+   "check": "In front stand stones reading “Sumiya, where Kusaka Genzui held secret talks” and “Sumiya with Shinsengumi sword cuts” (Wikipedia: Sumiya). The details of the sword marks could not be confirmed.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 角屋(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A7%92%E5%B1%8B"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/259136406"
+    }
+   ],
+   "pos_source": "osm:way/259136406"
+  },
+  {
+   "id": "k016",
+   "name": "Shimabara Great Gate",
+   "kind": "R",
+   "lat": 34.99256,
+   "lon": 135.74504,
+   "event_id": "ev_mibu",
+   "year": 1863.417,
+   "year_label": "c. late Edo",
+   "year_conf": "頃",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "The great gate at the east entrance to the Shimabara pleasure quarter, a registered Kyoto City cultural property.",
+   "check": "No source ties it directly to specific events of the period, so it is shown simply as the entrance to Shimabara. The west gate dates from 1732 (Wikipedia).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 島原大門(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%8E%9F%E5%A4%A7%E9%96%80"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/261807023"
+    }
+   ],
+   "pos_source": "osm:way/261807023"
+  },
+  {
+   "id": "k017",
+   "name": "Myoho-in (Flight of the Seven Nobles)",
+   "kind": "R",
+   "lat": 34.99036,
+   "lon": 135.77561,
+   "event_id": "ev_0818",
+   "year": 1863.746,
+   "year_label": "Sep 1863",
+   "year_conf": "定説",
+   "groups": [
+    "Court nobles",
+    "Choshu"
+   ],
+   "why": "Driven from Kyoto by the Coup of 18 August, Sanjo Sanetomi and six other nobles gathered at Myoho-in escorted by Choshu troops, and headed west.",
+   "check": "A monument to the flight of the seven nobles, about 2.5 m tall, stands in the southwest corner of the grounds (Wikipedia: Flight of the Seven Nobles, Myoho-in).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 七卿落ち(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%8D%BF%E8%90%BD%E3%81%A1"
+    },
+    {
+     "label": "Japanese Wikipedia: 妙法院(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E6%B3%95%E9%99%A2"
+    }
+   ],
+   "pos_source": "Wikipedia coordinates"
+  },
+  {
+   "id": "k018",
+   "name": "Seven Nobles monument",
+   "kind": "O",
+   "lat": 34.98974,
+   "lon": 135.77501,
+   "event_id": "ev_0818",
+   "year": 1863.746,
+   "year_label": "Sep 1863",
+   "year_conf": "定説",
+   "groups": [
+    "Court nobles"
+   ],
+   "why": "A monument to the flight of the seven nobles, likely the one said to stand in the grounds of Myoho-in.",
+   "check": "Position from OSM. It probably refers to the same monument as the Myoho-in pin, but OSM has two separate points and this could not be confirmed.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 七卿落ち(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%8D%BF%E8%90%BD%E3%81%A1"
+    },
+    {
+     "label": "Japanese Wikipedia: 妙法院(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E6%B3%95%E9%99%A2"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/9827095163"
+    }
+   ],
+   "pos_source": "osm:node/9827095163"
+  },
+  {
+   "id": "k019",
+   "name": "Sakaimachi Gate",
+   "kind": "R",
+   "lat": 35.01769,
+   "lon": 135.76316,
+   "event_id": "ev_0818",
+   "year": 1863.746,
+   "year_label": "Sep 1863",
+   "year_conf": "定説",
+   "groups": [
+    "Choshu"
+   ],
+   "why": "The main southern gate of the Kyoto Imperial Garden. In the Coup of 18 August, Choshu men removed from guarding this gate were barred from entering. It was a battlefield again in the Kinmon Incident the next year.",
+   "check": "Its use as the main gate for imperial processions is confirmed in the Kyoto Gyoen article. The fighting here in the Kinmon Incident comes from the account of the Maki and Kusaka units attacking Sakaimachi Gate.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 京都御苑(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BE%A1%E8%8B%91"
+    },
+    {
+     "label": "Japanese Wikipedia: 八月十八日の政変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%88%E5%8D%81%E5%85%AB%E6%97%A5%E3%81%AE%E6%94%BF%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 蛤御門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9B%A4%E5%BE%A1%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5556969796"
+    }
+   ],
+   "pos_source": "osm:node/5556969796"
+  },
+  {
+   "id": "k020",
+   "name": "Site of the Ikedaya Incident",
+   "kind": "O",
+   "lat": 35.00894,
+   "lon": 135.76989,
+   "event_id": "ev_ikedaya",
+   "year": 1864.519,
+   "year_label": "Jul 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi",
+    "Choshu",
+    "Tosa"
+   ],
+   "why": "Site of the inn where the Shinsengumi attacked pro-emperor activists. The first four to storm in are said to be Kondo Isami, Okita Soji, Nagakura Shinpachi and Todo Heisuke.",
+   "check": "A stone reading “Site of the Ikedaya Affair” marks the spot; the building is gone. The original building survived until about 1960 and is now a pub. The position matched Wikipedia coordinates and OSM.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 池田屋事件(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E5%B1%8B%E4%BA%8B%E4%BB%B6"
+    }
+   ],
+   "pos_source": "Wikipedia coordinates and Nominatim agree"
+  },
+  {
+   "id": "k021",
+   "name": "Sanjo Ohashi Bridge",
+   "kind": "R",
+   "lat": 35.00905,
+   "lon": 135.77172,
+   "event_id": "ev_ikedaya",
+   "year": 1864.519,
+   "year_label": "Jul 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "The bridge carrying Sanjo-dori over the Kamo River. Its post caps are said to bear sword cuts from the Ikedaya Incident.",
+   "check": "Whether the cuts come from the Ikedaya Incident goes no further than “it is said”. The current bridge was rebuilt in the Showa era, reusing the post caps.",
+   "rumor": "The sword marks on the post caps are said to be from the Ikedaya Incident, but there is no proof.",
+   "conf": "Legend",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 三条大橋(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/571549175"
+    }
+   ],
+   "pos_source": "osm:way/571549175"
+  },
+  {
+   "id": "k022",
+   "name": "Where Sakuma Shozan was killed",
+   "kind": "O",
+   "lat": 35.00903,
+   "lon": 135.77039,
+   "event_id": "ev_kinmon",
+   "year": 1864.613,
+   "year_label": "Jul 1864",
+   "year_conf": "頃",
+   "groups": [
+    "Activists (other)"
+   ],
+   "why": "Sakuma Shozan, a thinker from Shinano, came to Kyoto at Hitotsubashi Yoshinobu’s invitation and was struck down by assassins at Sanjo-Kiyamachi.",
+   "check": "The monument jointly marks Shozan and Omura Masujiro. Omura was attacked in 1869, outside this map’s period (to 1868). Wikipedia gives Shozan’s date only as “11 July”; the year was taken as Genji 1 (1864). A similar monument also stands near Kiyamachi-Oike (OSM), so there are two sites.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 佐久間象山(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E9%96%93%E8%B1%A1%E5%B1%B1"
+    },
+    {
+     "label": "Japanese Wikipedia: 大村益次郎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E7%9B%8A%E6%AC%A1%E9%83%8E"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5965970999"
+    }
+   ],
+   "pos_source": "osm:node/5965970999"
+  },
+  {
+   "id": "k023",
+   "name": "Hamaguri Gate",
+   "kind": "R",
+   "lat": 35.02313,
+   "lon": 135.7596,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Choshu",
+    "Aizu"
+   ],
+   "why": "A gate on the west side of the Kyoto Imperial Palace. In the Kinmon Incident, the fiercest fighting took place around it. Bullet marks remain on its pillars.",
+   "check": "Wikipedia (Hamaguri Gate) says the bullet marks can still be seen. Which fighting they come from is not confirmed.",
+   "rumor": "The bullet marks on the pillars are said to be from the Kinmon Incident.",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 蛤御門(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9B%A4%E5%BE%A1%E9%96%80"
+    },
+    {
+     "label": "Japanese Wikipedia: 禁門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A6%81%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/relation/7924612"
+    }
+   ],
+   "pos_source": "osm:relation/7924612"
+  },
+  {
+   "id": "k024",
+   "name": "Nakadachiuri Gate",
+   "kind": "R",
+   "lat": 35.02507,
+   "lon": 135.75957,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Choshu"
+   ],
+   "why": "In the Kinmon Incident, the Choshu units of Fukuhara, Kunishi and Kijima broke through this gate, guarded by Chikuzen, and entered the palace grounds.",
+   "check": "After the breakthrough, Satsuma troops guarding the Inui Gate came to help and turned the tide (Wikipedia: Kinmon Incident).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 蛤御門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9B%A4%E5%BE%A1%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 京都御苑(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BE%A1%E8%8B%91"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/relation/7924613"
+    }
+   ],
+   "pos_source": "osm:relation/7924613"
+  },
+  {
+   "id": "k025",
+   "name": "Inui Gate",
+   "kind": "R",
+   "lat": 35.02748,
+   "lon": 135.75959,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Satsuma",
+    "Choshu"
+   ],
+   "why": "The gate Satsuma troops guarded in the Kinmon Incident. When the Choshu forces that broke through Nakadachiuri Gate entered the palace, Satsuma rushed in and turned the battle.",
+   "check": "Account of the defence from Wikipedia (Kinmon Incident).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 蛤御門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9B%A4%E5%BE%A1%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 京都御苑(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BE%A1%E8%8B%91"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/relation/7924614"
+    }
+   ],
+   "pos_source": "osm:relation/7924614"
+  },
+  {
+   "id": "k026",
+   "name": "Kyoto Imperial Palace",
+   "kind": "R",
+   "lat": 35.02526,
+   "lon": 135.76235,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Court nobles"
+   ],
+   "why": "The palace that became a battlefield in the Kinmon Incident. The current buildings were rebuilt in 1855 after an 1854 fire, and are known as the Ansei-era palace.",
+   "check": "The course of the Kinmon Incident (Choshu forces entering the palace) is from the Kinmon Incident article, and the building history from the Kyoto Imperial Palace article.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 京都御所(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BE%A1%E6%89%80"
+    },
+    {
+     "label": "Japanese Wikipedia: 蛤御門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9B%A4%E5%BE%A1%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/554879249"
+    }
+   ],
+   "pos_source": "osm:way/554879249"
+  },
+  {
+   "id": "k027",
+   "name": "Site of the Takatsukasa residence (said to be where Kusaka Genzui died)",
+   "kind": "W",
+   "lat": 35.01855,
+   "lon": 135.76355,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Choshu"
+   ],
+   "why": "In the Kinmon Incident, Kusaka Genzui and Terajima Chuzaburo entered the Takatsukasa residence to petition the court, and took their own lives in the burning house.",
+   "check": "A sign in the Kyoto Imperial Garden marks the site (Wikipedia: Kyoto Gyoen). The exact spot of their deaths is not confirmed in sources, so the position is estimated (white dashed line).",
+   "rumor": "",
+   "conf": "Disputed",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 禁門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A6%81%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 久坂玄瑞(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%9D%82%E7%8E%84%E7%91%9E"
+    },
+    {
+     "label": "Japanese Wikipedia: 京都御苑(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BE%A1%E8%8B%91"
+    }
+   ],
+   "pos_source": "Nominatim(OSM)"
+  },
+  {
+   "id": "k028",
+   "name": "Site of the Choshu domain residence",
+   "kind": "O",
+   "lat": 35.01122,
+   "lon": 135.76959,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Choshu"
+   ],
+   "why": "Choshu’s Kyoto residence was in Kawaramachi. Defeated in the Kinmon Incident, the Choshu men are said to have set it on fire as they fled.",
+   "check": "Its location in Kawaramachi (Wikipedia: Choshu Domain) matches the monument position (OSM). The extent of the grounds is not confirmed.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 長州藩(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B7%9E%E8%97%A9"
+    },
+    {
+     "label": "Japanese Wikipedia: 蛤御門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%9B%A4%E5%BE%A1%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/4853385407"
+    }
+   ],
+   "pos_source": "osm:node/4853385407"
+  },
+  {
+   "id": "k029",
+   "name": "Site of Katsura Kogoro’s lodging (Kido Takayoshi)",
+   "kind": "O",
+   "lat": 35.00965,
+   "lon": 135.7704,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "c. 1864",
+   "year_conf": "頃",
+   "groups": [
+    "Choshu"
+   ],
+   "why": "After the Kinmon Incident, Katsura Kogoro (later Kido Takayoshi) hid in Kyoto with help from Ikumatsu and others.",
+   "check": "For the restaurant site called “Lodging of Katsura Kogoro and Ikumatsu”, Wikipedia states clearly that there is no record of the two living there at that time. The monument’s location remains a matter of legend.",
+   "rumor": "",
+   "conf": "Disputed",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 木戸孝允(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%88%B8%E5%AD%9D%E5%85%81"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5965971002"
+    }
+   ],
+   "pos_source": "osm:node/5965971002"
+  },
+  {
+   "id": "k030",
+   "name": "Site of Rokkaku Prison (where Hirano Kuniomi and others died)",
+   "kind": "O",
+   "lat": 35.00739,
+   "lon": 135.74676,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Activists (other)"
+   ],
+   "why": "With fire from the Kinmon Incident threatening the prison, 33 prisoners were executed, among them Hirano Kuniomi of the Ikuno uprising.",
+   "check": "Sources give no address for Rokkaku Prison, so the match with the monument position (OSM) is unconfirmed. Treat it as a rough guide.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 六角獄舎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E8%A7%92%E7%8D%84%E8%88%8E"
+    },
+    {
+     "label": "Japanese Wikipedia: 平野国臣(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%87%8E%E5%9B%BD%E8%87%A3"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6139857456"
+    }
+   ],
+   "pos_source": "osm:node/6139857456"
+  },
+  {
+   "id": "k031",
+   "name": "Cemetery of Choshu dead from the Kinmon Incident (Daikomyoji)",
+   "kind": "O",
+   "lat": 35.03299,
+   "lon": 135.76081,
+   "event_id": "ev_kinmon",
+   "year": 1864.635,
+   "year_label": "Aug 1864",
+   "year_conf": "定説",
+   "groups": [
+    "Choshu"
+   ],
+   "why": "The bodies of 20 Choshu men killed fighting Satsuma were buried by Satsuma at Daikomyoji, a sub-temple of Shokokuji. The Mori family set up gravestones in 1906.",
+   "check": "The cemetery is within the grounds of Shokokuji (OSM).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 禁門の変(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A6%81%E9%96%80%E3%81%AE%E5%A4%89"
+    },
+    {
+     "label": "Japanese Wikipedia: 相国寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E5%9B%BD%E5%AF%BA"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6798337683"
+    }
+   ],
+   "pos_source": "osm:node/6798337683"
+  },
+  {
+   "id": "k032",
+   "name": "Nishi Honganji, Drum Tower (Shinsengumi quarters)",
+   "kind": "R",
+   "lat": 34.99277,
+   "lon": 135.7526,
+   "event_id": "ev_satcho",
+   "year": 1865.167,
+   "year_label": "Mar 1865",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "In March 1865 the Shinsengumi took over the north assembly hall and drum tower of Nishi Honganji as quarters, and stayed until June 1867. They drilled with cannon and rifles in the grounds, to the temple’s complaint.",
+   "check": "The north assembly hall is gone, but the drum tower remains. Details of how the tower looked then could not be confirmed.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 西本願寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%9C%AC%E9%A1%98%E5%AF%BA"
+    },
+    {
+     "label": "Japanese Wikipedia: 新選組(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%81%B8%E7%B5%84"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/99182469"
+    }
+   ],
+   "pos_source": "osm:way/99182469"
+  },
+  {
+   "id": "k033",
+   "name": "Site of the Fudodomura quarters (estimated)",
+   "kind": "W",
+   "lat": 34.98695,
+   "lon": 135.75518,
+   "event_id": "ev_shinsengumi_move",
+   "year": 1867.455,
+   "year_label": "Jun 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "On 15 June 1867, the Shinsengumi moved its quarters from Nishi Honganji to Fudodo village.",
+   "check": "The moving date comes from the Shinsengumi timeline. The monument position (OSM) and exact grounds could not be confirmed, so the position is estimated (white dashed line).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 新選組(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%81%B8%E7%B5%84"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/6680892689"
+    }
+   ],
+   "pos_source": "osm:node/6680892689"
+  },
+  {
+   "id": "k034",
+   "name": "Site of the Satsuma residence (Nihonmatsu)",
+   "kind": "O",
+   "lat": 35.03006,
+   "lon": 135.7595,
+   "event_id": "ev_satcho",
+   "year": 1866.183,
+   "year_label": "Jan 1866",
+   "year_conf": "定説",
+   "groups": [
+    "Satsuma"
+   ],
+   "why": "Satsuma’s Kyoto residence, the Nihonmatsu mansion, stood where Doshisha University is today. Sakamoto Ryoma is said to have reconciled Satsuma and Choshu here and had them sign the alliance at the Konoe villa.",
+   "check": "The match of location follows the Nakaoka Shintaro article (Nihonmatsu Satsuma residence = today’s Doshisha University).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 中岡慎太郎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B2%A1%E6%85%8E%E5%A4%AA%E9%83%8E"
+    },
+    {
+     "label": "Japanese Wikipedia: 薩長同盟(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E9%95%B7%E5%90%8C%E7%9B%9F"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/13253300528"
+    }
+   ],
+   "pos_source": "osm:node/13253300528"
+  },
+  {
+   "id": "k035",
+   "name": "Where the Satsuma-Choshu Alliance was signed (location disputed)",
+   "kind": "W",
+   "lat": 35.03773,
+   "lon": 135.75834,
+   "event_id": "ev_satcho",
+   "year": 1866.183,
+   "year_label": "Mar 1866",
+   "year_conf": "定説",
+   "groups": [
+    "Satsuma",
+    "Choshu",
+    "Sakamoto Ryoma"
+   ],
+   "why": "The Satsuma-Choshu Alliance was signed on 7 March 1866 at the Ohanabatake mansion (Komatsu Tatewaki’s residence), a Konoe family villa.",
+   "check": "Japanese Wikipedia: 中岡慎太郎」は場所を「堀川通一条東の近衛家別邸としているが、碑の点(OSM)はそこより約900m北にあり食い違う。どちらが正しいかは確認できておらず、位置は推定(白破線)。",
+   "rumor": "",
+   "conf": "Disputed",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 薩長同盟(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E9%95%B7%E5%90%8C%E7%9B%9F"
+    },
+    {
+     "label": "Japanese Wikipedia: 中岡慎太郎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B2%A1%E6%85%8E%E5%A4%AA%E9%83%8E"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5323187220"
+    }
+   ],
+   "pos_source": "osm:node/5323187220"
+  },
+  {
+   "id": "k036",
+   "name": "Nijo Castle (offer to return power)",
+   "kind": "R",
+   "lat": 35.01396,
+   "lon": 135.74851,
+   "event_id": "ev_taisei",
+   "year": 1867.855,
+   "year_label": "Nov 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Shogunate / Hikone"
+   ],
+   "why": "On 13 October 1867, Tokugawa Yoshinobu gathered about 50 senior retainers from 40 domains in the Great Hall of the Ninomaru Palace to discuss returning power. He submitted the offer to the court on the 14th.",
+   "check": "Date and place from Wikipedia (Return of power to the emperor).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 大政奉還(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%94%BF%E5%A5%89%E9%82%84"
+    },
+    {
+     "label": "Japanese Wikipedia: 二条城(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%9D%A1%E5%9F%8E"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/57111281"
+    }
+   ],
+   "pos_source": "osm:way/57111281"
+  },
+  {
+   "id": "k037",
+   "name": "Site of the Tosa domain residence",
+   "kind": "O",
+   "lat": 35.0062,
+   "lon": 135.77051,
+   "event_id": "ev_taisei",
+   "year": 1867.755,
+   "year_label": "Oct 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Tosa"
+   ],
+   "why": "Through the efforts of Goto Shojiro and others, Tosa submitted the proposal to return power to the emperor. Its Kyoto residence was in Kawaramachi.",
+   "check": "Japanese Wikipedia: 土佐藩」は藩邸を「四条通河原町とするが、碑の点(OSM)は三条寄りで、表記の食い違いがある。位置は目安。建白書の提出は10月3日(後藤象二郎)。",
+   "rumor": "",
+   "conf": "Disputed",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 土佐藩(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E4%BD%90%E8%97%A9"
+    },
+    {
+     "label": "Japanese Wikipedia: 後藤象二郎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E8%B1%A1%E4%BA%8C%E9%83%8E"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/2548425938"
+    }
+   ],
+   "pos_source": "osm:node/2548425938"
+  },
+  {
+   "id": "k038",
+   "name": "Tomb of Emperor Komei, Nochi no Tsukinowa no Higashiyama (in Sennyuji)",
+   "kind": "O",
+   "lat": 34.97784,
+   "lon": 135.78222,
+   "event_id": "ev_komei_death",
+   "year": 1867.079,
+   "year_label": "Jan 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Court nobles"
+   ],
+   "why": "Emperor Komei died on 30 January 1867. His tomb was built on the hill behind Sennyuji in the style of an ancient round burial mound.",
+   "check": "The tomb is within Sennyuji as designated by the Imperial Household Agency (Wikipedia: Emperor Komei). The point is from OSM.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 孝明天皇(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AD%9D%E6%98%8E%E5%A4%A9%E7%9A%87"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/10657012295"
+    }
+   ],
+   "pos_source": "osm:node/10657012295"
+  },
+  {
+   "id": "k039",
+   "name": "Site of the Omiya (where Sakamoto Ryoma and Nakaoka Shintaro were attacked)",
+   "kind": "O",
+   "lat": 35.00558,
+   "lon": 135.7691,
+   "event_id": "ev_omiya",
+   "year": 1867.941,
+   "year_label": "Dec 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Sakamoto Ryoma",
+    "Tosa"
+   ],
+   "why": "On 10 December 1867, Sakamoto Ryoma, Nakaoka Shintaro and their servant Yamada Tokichi were attacked at the Omiya on Kawaramachi-dori, south of Takoyakushi.",
+   "check": "The monument stands where the inside of the Omiya building was (Wikipedia). The Mimawarigumi is the accepted culprit, but other theories exist.",
+   "rumor": "There are many theories about who was behind it, such as testimony pointing to orders from a certain lord, but nothing is settled.",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 近江屋事件(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%B1%8B%E4%BA%8B%E4%BB%B6"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5154425656"
+    }
+   ],
+   "pos_source": "osm:node/5154425656"
+  },
+  {
+   "id": "k040",
+   "name": "Suya (Kaientai Kyoto headquarters)",
+   "kind": "R",
+   "lat": 35.00849,
+   "lon": 135.76995,
+   "event_id": "ev_omiya",
+   "year": 1867.75,
+   "year_label": "c. Oct 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Sakamoto Ryoma",
+    "Tosa"
+   ],
+   "why": "Ryoma set up the Kaientai’s Kyoto headquarters on the second floor of Suya, a timber merchant, and used a room facing the street himself. He moved to the Omiya around October 1867.",
+   "check": "The ground floor is a shop and the second floor is a public gallery about Ryoma (Wikipedia: Suya).",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 酢屋(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%85%A2%E5%B1%8B"
+    },
+    {
+     "label": "Japanese Wikipedia: 近江屋事件(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%B1%8B%E4%BA%8B%E4%BB%B6"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/581621299"
+    }
+   ],
+   "pos_source": "osm:way/581621299"
+  },
+  {
+   "id": "k041",
+   "name": "Kyoto Ryozen Gokoku Shrine (graves of Ryoma and Shintaro)",
+   "kind": "R",
+   "lat": 34.9995,
+   "lon": 135.78321,
+   "event_id": "ev_omiya",
+   "year": 1867.941,
+   "year_label": "Dec 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Sakamoto Ryoma",
+    "Activists (other)"
+   ],
+   "why": "Sakamoto Ryoma, Nakaoka Shintaro, Kido Takayoshi and other activists are enshrined here, and the east side is the Ryozen cemetery for them. The Ryoma Festival is held on 15 November.",
+   "check": "Enshrined figures and the festival from Wikipedia (Kyoto Ryozen Gokoku Shrine). Ryoma’s funeral was held at Reimei Shrine just to the south.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 京都霊山護國神社(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E9%9C%8A%E5%B1%B1%E8%AD%B7%E5%9C%8B%E7%A5%9E%E7%A4%BE"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/522894733"
+    }
+   ],
+   "pos_source": "osm:way/522894733"
+  },
+  {
+   "id": "k042",
+   "name": "Ryozen Museum of History (Bakumatsu and Meiji Restoration Museum)",
+   "kind": "R",
+   "lat": 34.99925,
+   "lon": 135.7828,
+   "event_id": "ev_omiya",
+   "year": 1867.944,
+   "year_label": "1867",
+   "year_conf": "頃",
+   "groups": [
+    "Shinsengumi",
+    "Sakamoto Ryoma"
+   ],
+   "why": "A museum dedicated to the end of the Edo period and the Meiji Restoration. It displays swords used by Ryoma, Hijikata Toshizo and Kondo Isami, and models of the Ikedaya and Teradaya incidents.",
+   "check": "Exhibits from Wikipedia (Ryozen Museum of History). Displays change, so check on site.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 霊山歴史館(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9C%8A%E5%B1%B1%E6%AD%B4%E5%8F%B2%E9%A4%A8"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/5273095700"
+    }
+   ],
+   "pos_source": "osm:node/5273095700"
+  },
+  {
+   "id": "k043",
+   "name": "Gesshin-in (Goryo Eji quarters)",
+   "kind": "R",
+   "lat": 35.00107,
+   "lon": 135.78008,
+   "event_id": "ev_abura",
+   "year": 1867.417,
+   "year_label": "Jun 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "After leaving the Shinsengumi, Ito Kashitaro and others set up quarters at Gesshin-in, a sub-temple of Kodaiji, in June 1867, and called themselves the Goryo Eji, guards of Emperor Komei’s tomb.",
+   "check": "Events at the quarters are confirmed in the Kodaiji and Goryo Eji articles. The monument (OSM) is right next to Gesshin-in.",
+   "rumor": "",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 高台寺(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8F%B0%E5%AF%BA"
+    },
+    {
+     "label": "Japanese Wikipedia: 御陵衛士(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E9%99%B5%E8%A1%9B%E5%A3%AB"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/way/522959941"
+    }
+   ],
+   "pos_source": "osm:way/522959941"
+  },
+  {
+   "id": "k044",
+   "name": "Where Ito Kashitaro was killed (Aburanokoji)",
+   "kind": "O",
+   "lat": 34.9881,
+   "lon": 135.75389,
+   "event_id": "ev_abura",
+   "year": 1867.95,
+   "year_label": "Dec 1867",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "On his way back from a drinking party hosted by Kondo Isami, Ito was attacked and killed by Shinsengumi men in front of Honkoji. His body was left at the Aburanokoji-Shichijo crossing, and Todo Heisuke and others who came to collect it were also killed.",
+   "check": "That the attack was “in front of Honkoji” is confirmed in Wikipedia (Ito Kashitaro, Aburanokoji Incident). Monument position from OSM.",
+   "rumor": "Wikipedia also notes that the claim Ito was plotting to kill Kondo cannot be confirmed in letters from the time.",
+   "conf": "Established",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 油小路事件(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B2%B9%E5%B0%8F%E8%B7%AF%E4%BA%8B%E4%BB%B6"
+    },
+    {
+     "label": "Japanese Wikipedia: 伊東甲子太郎(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E7%94%B2%E5%AD%90%E5%A4%AA%E9%83%8E"
+    },
+    {
+     "label": "Location: OpenStreetMap",
+     "url": "https://www.openstreetmap.org/node/7200564759"
+    }
+   ],
+   "pos_source": "osm:node/7200564759"
+  },
+  {
+   "id": "k045",
+   "name": "Sanjo riverbank where Kondo Isami’s head was displayed (estimated)",
+   "kind": "W",
+   "lat": 35.0092,
+   "lon": 135.771,
+   "event_id": "ev_after_toba",
+   "year": 1868.377,
+   "year_label": "May 1868",
+   "year_conf": "定説",
+   "groups": [
+    "Shinsengumi"
+   ],
+   "why": "Kondo Isami was beheaded at Itabashi on 17 May 1868, and his head was displayed on the Sanjo riverbank in Kyoto. What happened to it afterwards is unknown.",
+   "check": "Sources do not give the exact spot, so it is placed near Sanjo Ohashi as an estimate (white dashed line).",
+   "rumor": "",
+   "conf": "Disputed",
+   "sources": [
+    {
+     "label": "Japanese Wikipedia: 近藤勇(CC BY-SA)",
+     "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E8%97%A4%E5%8B%87"
+    }
+   ],
+   "pos_source": "Near Sanjo Ohashi (estimated)"
+  }
+ ]
+}
